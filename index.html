@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>松岡研究室</title>
+<meta name="claude:search" content="松江工業高等専門学校 情報工学科 松岡研究室のウェブページ。ニュース、研究テーマ、論文、アウトリーチ、教員紹介、アクセスを1ページにまとめた、文字中心のシンプルな研究室サイト。ニュースは直近5件を表示し、それより前は別画面にまとめる。">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161413);--ink:light-dark(#1c1a19,#edeae7);--mute:light-dark(#625c58,#aaa39d);--line:light-dark(#dcd7d3,#3a3532);--mars:light-dark(#a53c17,#f08a5d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Yu Gothic Medium","Noto Sans JP",Meiryo,sans-serif;overflow-wrap:anywhere}
+header,main,footer{max-width:960px;margin:0 auto;padding-inline:20px}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1{font-size:clamp(36px,6vw,48px);line-height:1.2}
+h1 .formal{display:inline-block;font-size:clamp(20px,3.2vw,26px);line-height:1.5}
+h2{font-size:20px;line-height:1.5}
+h3{font-size:17px;line-height:1.6}
+a{color:var(--mars);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--mars);outline-offset:3px}
+header{padding-block:clamp(48px,9vw,96px) 40px}
+header p{max-width:38em}
+header h1+p{margin-top:20px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:20px}
+nav a{padding-block:8px}
+section{display:grid;grid-template-columns:11em minmax(0,1fr);gap:16px 32px;padding-block:40px;border-top:1px solid var(--line)}
+section>div{display:grid;gap:24px}
+ul{list-style:none;display:grid;gap:16px}
+dl{display:grid;grid-template-columns:6em minmax(0,1fr);gap:8px 16px}
+dl>div{display:contents}
+dt,.sub{color:var(--mute)}
+footer{padding-block:24px 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:680px){section{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header>
+  <p class="sub">松江工業高等専門学校 情報工学科</p>
+  <h1>松岡研究室<span class="formal">（数理地球惑星科学）</span></h1>
+  <p>数値計算・データ解析・観測を使って、火星衛星の起源から日本の天気まで、地球や惑星に関わる幅広いテーマを研究しています。</p>
+  <nav aria-label="ページ内リンク">
+    <a href="#news">ニュース</a>
+    <a href="#research">研究</a>
+    <a href="#papers">論文</a>
+    <a href="#outreach">アウトリーチ</a>
+    <a href="#member">教員・アクセス</a>
+  </nav>
+</header>
+
+<main>
+<!-- ニュースはすべてここに新しい順で追加する。data-m は年月。
+     新しい5件だけがトップに残り、6件目以降は #past-news に年度別（4月始まり）で自動的に移る。 -->
+<section id="news">
+  <h2>ニュース</h2>
+  <div>
+  <dl id="news-list">
+    <div data-m="2026-10"><dt>2026年10月</dt><dd><a href="https://mmx-news.isas.jaxa.jp/?lang=ja&amp;p=2966">第10回MMX SWT meeting</a>（東京科学大学）で口頭発表しました。</dd></div>
+    <div data-m="2026-08"><dt>2026年8月</dt><dd>共著論文がSOLAに掲載されました。<br>Inatsu, M., Nakano, N., &amp; Matsuoka, R. N. <a href="https://doi.org/10.1007/s44393-026-00040-0">Proof of concept for a low-order Fokker–Planck formulation using the Lorenz system</a>. SOLA, 22, 37.</dd></div>
+    <div data-m="2026-08"><dt>2026年8月</dt><dd>小中学生向けの工作教室<a href="https://info.matsue-ct.ac.jp/news/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B92026%E5%B9%B4%E5%BA%A6#h.rnlug194citd">「Ruby言語でRuby（宝石）を作ってみよう」</a>で、ルビーの合成実験を行いました。</dd></div>
+    <div data-m="2026-05"><dt>2026年5月</dt><dd><a href="https://www.jpgu.org/meeting_e2026/sessionlist_en/detail/P-PS07.html">JpGU-AGU Joint Meeting 2026</a>で口頭発表しました。</dd></div>
+    <div data-m="2026-05"><dt>2026年5月</dt><dd>共著論文がClimate Dynamicsに掲載されました。<br>Ohnishi, H., Inatsu, M., &amp; Matsuoka, R. N. <a href="https://doi.org/10.1007/s00382-026-08161-9">Development of latent resampling downscaling and its application to climate change projection</a>. Climate Dynamics, 64, 214.</dd></div>
+    <div data-m="2026-04"><dt>2026年4月</dt><dd>卒業研究生2名を受け入れました。</dd></div>
+    <div data-m="2026-04"><dt>2026年4月</dt><dd>松岡が松江高専 情報工学科に着任しました。</dd></div>
+  </dl>
+  <p id="news-more" hidden><a href="#past-news">過去のニュース</a></p>
+  </div>
+</section>
+
+<section id="research">
+  <h2>研究</h2>
+  <div>
+    <div>
+      <h3>小惑星はいかにして衛星となるか</h3>
+      <p>火星の衛星フォボスとダイモスは、小惑星によく似た天体です。太陽のまわりを回っていた小惑星は、どのようにして惑星の重力に捕まり、衛星となるのでしょうか。その過程を、天体力学の理論と数値計算で調べています。</p>
+    </div>
+    <div>
+      <h3>気象パターンの数理</h3>
+      <p>ある日の気圧配置は、非常に多くの変数をもつ状態空間の一点とみなせます。実際に現れる天気が、その空間の中でどのような低次元の構造をつくるのかを、力学系や確率過程の考え方とデータ解析から探っています。</p>
+    </div>
+    <div>
+      <h3>小惑星による恒星食の観測</h3>
+      <p>小惑星が恒星の手前を横切り、星の光が一瞬消える現象が恒星食です。小型望遠鏡を用いて複数の地点で消えた時刻を測り、小惑星の位置と形を調べています。</p>
+    </div>
+    <div>
+      <h3>卒業研究を考えている学生のみなさんへ</h3>
+      <p>卒業研究のテーマは、上に挙げたものに限りません。宇宙、惑星、気象、海洋、地震、火山など、地球惑星科学に関わるテーマを幅広く受け入れています。「これが気になる」という段階でかまいませんので、気軽に相談に来てください。</p>
+    </div>
+  </div>
+</section>
+
+<section id="papers">
+  <h2>主な論文</h2>
+  <ul>
+    <li>松岡 亮, 稲津 將 (2026). 豪雪に基づく日本の気象区分. 天気, 73(1), 5–12.</li>
+    <li>Matsuoka, R. N., &amp; Kuramoto, K. (2025). <a href="https://doi.org/10.1093/mnras/staf1534">Origin of Phobos and Deimos: gas-drag capture of temporarily captured bodies</a>. MNRAS, 543(3), 2613–2632.<br><a href="https://www2.sci.hokudai.ac.jp/faculty/wp/wp-content/uploads/2025/10/251014_pr2.pdf">プレスリリース（北海道大学、PDF）</a></li>
+    <li>Matsuoka, R. N., &amp; Inatsu, M. (2024). <a href="https://www.jstage.jst.go.jp/article/sola/20/0/20_2024-040/_article/-char/ja">Weather classifications for high temperatures in Japanese cities</a>. SOLA, 20, 298–305.</li>
+    <li><a href="https://researchmap.jp/matryo">すべての業績（researchmap）</a></li>
+  </ul>
+</section>
+
+<section id="outreach">
+  <h2>アウトリーチ</h2>
+  <div>
+    <p>火星衛星の起源などの宇宙科学の講演や、ピンホール式プラネタリウムやルビーの合成実験など、手づくりの地学教材の開発・実演を行っています。</p>
+  </div>
+</section>
+
+<section id="member">
+  <h2>教員・アクセス</h2>
+  <div>
+    <div>
+      <h3>松岡 亮（Ryo N. Matsuoka）</h3>
+      <p>情報工学科 助教、博士（理学）</p>
+    </div>
+    <dl>
+      <dt>専門</dt><dd>地球惑星科学</dd>
+      <dt>経歴</dt><dd>北海道大学大学院理学研究院 博士研究員を経て、2026年4月より現職</dd>
+      <dt>所在地</dt><dd>〒690-8518 島根県松江市西生馬町14-4<br>松江工業高等専門学校 情報工学科</dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<main id="archive" hidden>
+  <section>
+    <h2>過去のニュース</h2>
+    <p><a href="#news">トップページに戻る</a></p>
+  </section>
+</main>
+
+<footer>© 2026 松岡研究室</footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const fiscal = (y, m) => m >= 4 ? y : y - 1;
+  const LATEST = 5; // トップに表示する件数
+  const top = document.querySelector('main'), archive = $('archive'), years = {};
+
+  for (const item of [...$('news-list').children].slice(LATEST)) {
+    const y = fiscal(...item.dataset.m.split('-').map(Number));
+    if (!years[y]) {
+      const s = document.createElement('section'), h = document.createElement('h2');
+      h.textContent = y + '年度';
+      years[y] = document.createElement('dl');
+      s.append(h, years[y]);
+      archive.append(s);
+    }
+    years[y].append(item);
+  }
+  $('news-more').hidden = !Object.keys(years).length;
+
+  const show = () => {
+    const past = location.hash === '#past-news', was = archive.hidden;
+    top.hidden = past;
+    archive.hidden = !past;
+    if (past) scrollTo(0, 0);
+    else if (!was && location.hash) $(location.hash.slice(1))?.scrollIntoView();
+  };
+  addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>
